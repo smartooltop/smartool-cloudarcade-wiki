@@ -6,3 +6,4 @@ node_modules/
 .idea/
 .codeartsdoer/
 .merkle-snapshot.json
+/.arts
